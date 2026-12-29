@@ -1,0 +1,4 @@
+openai          #Verbindung zu Novvita/OpenAI API
+pandas          #Excel einlesen und bearbeiten
+openpyxl        #xlsx dateien lesen
+python-dotenv   #API-key aus .env laden

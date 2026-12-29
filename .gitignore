@@ -1,0 +1,18 @@
+# Python virtual environments
+.venv/
+venv/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Environment variables
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Separate Survey repository
+Survey_GitHub/
